@@ -14,3 +14,4 @@ Bu depo, BLM2537 Ağ Tabanlı Programlamaya Giriş dersi kapsamında geliştiril
 * **Hafta 2:** `menulerimiz.html` sayfası geliştirildi. HTML5 semantik etiketleri (`<main>`, `<section>`, `<ul>`, `<ol>`), yemek listesi tablosu (`colspan` kullanımı) ve harici stil dosyası (`stil.css` ile kutu modeli ve ortalama) projeye dahil edildi.
 * **Hafta 3:** tarif-ekle formu ve sayfa baglantilari eklendi
 * **Hafta 4:** Flexbox düzeni ve yeni logolar eklendi
+* **Hafta 5:** Mobil uyum (Responsive tasarım) ve CSS Media Queries eklendi
