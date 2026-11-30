@@ -7,6 +7,16 @@ Bu depo, BLM2537 Ağ Tabanlı Programlamaya Giriş dersi kapsamında geliştiril
 
 
 ---
+# Yemek Tarifleri
+Bu proje, BLM2537 Ağ Tabanlı Programlamaya Giriş dersi kapsamında geliştirilen dönem projesidir.
+
+## Kurulum ve Çalıştırma
+Projede sunucu veya veritabanı kullanılmadığı için ekstra bir kuruluma ihtiyaç yoktur. Projeyi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
+
+1. Proje dosyalarını bilgisayarınıza indirin.
+2. Klasörü **VS Code** ile açın.
+3. Sol menüden `index.html` dosyasını seçin.
+4. Dosyaya sağ tıklayıp **"Open with Live Server"** seçeneğine tıklayarak siteyi tarayıcınızda görüntüleyebilirsiniz.
 
 ### Haftalık Geliştirme Özeti
 
