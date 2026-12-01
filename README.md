@@ -18,6 +18,10 @@ Projede sunucu veya veritabanı kullanılmadığı için ekstra bir kuruluma iht
 3. Sol menüden `index.html` dosyasını seçin.
 4. Dosyaya sağ tıklayıp **"Open with Live Server"** seçeneğine tıklayarak siteyi tarayıcınızda görüntüleyebilirsiniz.
 
+## Drive Linki 
+https://drive.google.com/drive/folders/1A7a-v1bSAYVwAhSOwPcI5jDtvfG_K24W
+
+
 ### Haftalık Geliştirme Özeti
 
 * **Hafta 1:** Proje ana sayfası (`index.html`) iskeleti oluşturuldu, temel tasarım yapısı başlatıldı.
