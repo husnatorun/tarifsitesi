@@ -29,3 +29,9 @@ https://drive.google.com/drive/folders/1A7a-v1bSAYVwAhSOwPcI5jDtvfG_K24W
 * **Hafta 3:** tarif-ekle formu ve sayfa baglantilari eklendi
 * **Hafta 4:** Flexbox düzeni ve yeni logolar eklendi
 * **Hafta 5:** Mobil uyum (Responsive tasarım) ve CSS Media Queries eklendi
+* ### Hafta 6: JavaScript Temelleri ve DOM Manipülasyonu
+Bu hafta projeye dinamik özellikler kazandırmak amacıyla JavaScript entegrasyonu yapılmıştır:
+- **DOM Manipülasyonu:** Kullanıcı deneyimini artırmak için siteye "Karanlık Mod (Dark Mode)" özelliği eklendi. `classList.toggle` yöntemi kullanılarak sayfanın teması krem-bordo renk paletine uygun gece moduna geçirildi.
+- **Event Listeners (Olay Dinleyicileri):** Buton tıklamaları `addEventListener` ile dinlenerek anlık sayfa değişimleri sağlandı.
+- **Form Doğrulama (Validation):** Kullanıcının "Tarif Ekle" sayfasında boş form göndermesini engellemek için koşullu yapılar (`if/else`) kullanıldı. Hatalı işlemlerde `event.preventDefault()` ile sayfa yenilenmesi durdurularak kullanıcıya `alert` bildirimleri gösterildi.
+- JS dosyası tüm HTML sayfalarına `defer` parametresi ile başarıyla bağlandı.
