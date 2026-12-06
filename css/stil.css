@@ -121,3 +121,61 @@ form {
     flex-direction: column;
   }
 }
+
+
+#tema {
+  background-color: #f7f4eb; 
+  color: #4e0404; 
+  border: 1px solid #6e1a00;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#tema:hover {
+  background-color: #750000;
+  color: #fdfbf7;
+}
+
+
+body.karanlik {
+  background-color: #1a1715; 
+  color: #f7f4eb; 
+}
+
+body.karanlik h1, body.karanlik h2, body.karanlik h3 {
+  color: #d48b8b; 
+}
+
+body.karanlik .kart, body.karanlik form, body.karanlik table, body.karanlik footer {
+  background-color: #27211d;
+  border: 1px solid #4a3c34;
+  color: #f7f4eb;
+}
+
+body.karanlik th {
+  background-color: #4e0404; 
+  color: #f7f4eb;
+}
+
+body.karanlik nav a {
+  color: #f7f4eb;
+  border-color: #d48b8b;
+}
+
+body.karanlik nav a:hover {
+  background-color: #d48b8b;
+  color: #1a1715;
+}
+
+body.karanlik #tema {
+  background-color: #27211d;
+  color: #f7f4eb;
+  border: 1px solid #d48b8b;
+}
+
+body.karanlik #tema:hover {
+  background-color: #d48b8b;
+  color: #1a1715;
+}
