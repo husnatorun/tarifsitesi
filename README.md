@@ -35,3 +35,11 @@ Bu hafta projeye dinamik özellikler kazandırmak amacıyla JavaScript entegrasy
 - **Event Listeners (Olay Dinleyicileri):** Buton tıklamaları `addEventListener` ile dinlenerek anlık sayfa değişimleri sağlandı.
 - **Form Doğrulama (Validation):** Kullanıcının "Tarif Ekle" sayfasında boş form göndermesini engellemek için koşullu yapılar (`if/else`) kullanıldı. Hatalı işlemlerde `event.preventDefault()` ile sayfa yenilenmesi durdurularak kullanıcıya `alert` bildirimleri gösterildi.
 - JS dosyası tüm HTML sayfalarına `defer` parametresi ile başarıyla bağlandı.
+### Hafta 7: Veri Saklama (`localStorage`) ve Dinamik CRUD İşlemleri
+Bu hafta projeye tarayıcı tabanlı kalıcı veri saklama özelliği kazandırılmış ve tarifler için tam CRUD (Oluşturma, Okuma, Güncelleme, Silme) yapısı kurulmuştur:
+- **Kalıcı Karanlık Tema:** Kullanıcının tema tercihi `localStorage.setItem` ve `localStorage.getItem` metotlarıyla hafızaya kaydedilerek tüm sayfalar arasında korunması sağlandı.
+- **Tarifler Sayfası (`tarifler.html`):** Eklenen tariflerin listelenmesi için yeni sayfa ve proje temasına uygun logo eklendi.
+- **Tarif Kaydetme (Create):** `tarif-ekle.html` formundan alınan veriler benzersiz `id` (`Date.now()`) ile nesne haline getirilip `JSON.stringify` kullanılarak `localStorage`'a kaydedildi.
+- **Dinamik Listeleme (Read):** `JSON.parse` ile okunan tarifler, `document.createElement` ve `forEach` döngüsü kullanılarak sayfada dinamik kartlar (`.kart`) halinde oluşturuldu.
+- **Güncelleme ve Silme (Update / Delete):** Her tarif kartına `data-id` özelliğiyle bağlı **Düzenle** (`find` ve `prompt`) ve **Sil** (`filter`) butonları eklendi; yapılan değişikliklerin anlık olarak `localStorage`'a ve ekrana yansıması sağlandı.
+- **Responsive Izgara Tasarımı:** CSS Grid (`grid-template-columns: repeat(2, 1fr)`) kullanılarak tarif kartlarının masaüstünde ikişer sütun, mobil cihazlarda tek sütun halinde hizalanması ve karanlık mod buton stilleri tamamlandı.
