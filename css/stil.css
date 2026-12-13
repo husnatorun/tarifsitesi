@@ -179,3 +179,61 @@ body.karanlik #tema:hover {
   background-color: #d48b8b;
   color: #1a1715;
 }
+
+/* Kartların alt satıra geçmesi ve CRUD butonları */
+.kart-kapsayici {
+  flex-wrap: wrap;
+}
+
+.kart {
+  min-width: 260px;
+}
+
+.kart-butonlar {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.duzenle-btn, .sil-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #6e1a00;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.duzenle-btn {
+  background-color: #f7f4eb;
+  color: #4e0404;
+}
+
+.sil-btn {
+  background-color: #750000;
+  color: #fdfbf7;
+}
+
+body.karanlik .duzenle-btn {
+  background-color: #1a1715;
+  color: #f7f4eb;
+  border-color: #d48b8b;
+}
+
+body.karanlik .sil-btn {
+  background-color: #4e0404;
+  color: #f7f4eb;
+  border-color: #d48b8b;
+}
+
+/* Tarifler sayfasında kartları tam ikişer ikişer dizme */
+#tarifListesi {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  #tarifListesi {
+    grid-template-columns: 1fr; /* Telefonda alt alta tek sıra */
+  }
+}
