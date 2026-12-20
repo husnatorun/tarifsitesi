@@ -29,9 +29,38 @@
         <section id="tarifler-alani">
             <h2>Eklenen Tarifler</h2>
             <p>Kullanıcıların paylaştığı tüm tarifler aşağıda listelenmektedir.</p>
-            
+
+            <div class="filtre-alani">
+                <input type="text" id="aramaKutusu" placeholder="Tarif adı ara...">
+
+                <select id="kategoriFiltre">
+                    <option value="hepsi">Tüm Kategoriler</option>
+                    <option value="Çorba">Çorba</option>
+                    <option value="Ana Yemek">Ana Yemek</option>
+                    <option value="Tatlı">Tatlı</option>
+                    <option value="Hamur İşi">Hamur İşi</option>
+                </select>
+
+                <select id="zorlukFiltre">
+                    <option value="hepsi">Tüm Zorluklar</option>
+                    <option value="kolay">Kolay</option>
+                    <option value="orta">Orta</option>
+                    <option value="zor">Zor</option>
+                </select>
+
+                <label class="favori-etiket">
+                    <input type="checkbox" id="favoriFiltre">
+                    Sadece Favoriler
+                </label>
+
+                <button id="filtreTemizle" type="button">Temizle</button>
+            </div>
+
+            <p id="tarifSayisi" class="tarif-sayisi"></p>
+
             <div id="tarifListesi" class="kart-kapsayici"></div>
         </section>
+        
     </main>
 
     <footer>

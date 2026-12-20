@@ -180,7 +180,6 @@ body.karanlik #tema:hover {
   color: #1a1715;
 }
 
-/* Kartların alt satıra geçmesi ve CRUD butonları */
 .kart-kapsayici {
   flex-wrap: wrap;
 }
@@ -225,7 +224,6 @@ body.karanlik .sil-btn {
   border-color: #d48b8b;
 }
 
-/* Tarifler sayfasında kartları tam ikişer ikişer dizme */
 #tarifListesi {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -234,6 +232,90 @@ body.karanlik .sil-btn {
 
 @media (max-width: 768px) {
   #tarifListesi {
-    grid-template-columns: 1fr; /* Telefonda alt alta tek sıra */
+    grid-template-columns: 1fr; 
   }
+}
+
+.filtre-alani {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  background-color: #f7f4eb;
+  border: 1px solid #6e1a00;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+
+.filtre-alani input[type="text"],
+.filtre-alani select {
+  padding: 8px 12px;
+  border: 1px solid #6e1a00;
+  border-radius: 6px;
+  background-color: #fdfbf7;
+  color: #4e0404;
+  font-size: 14px;
+}
+
+.filtre-alani input[type="text"] {
+  flex: 1;
+  min-width: 180px;
+}
+
+.favori-etiket {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: bold;
+  color: #4e0404;
+  cursor: pointer;
+}
+
+#filtreTemizle {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #6e1a00;
+  background-color: #4e0404;
+  color: #f7f4eb;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#filtreTemizle:hover {
+  background-color: #750000;
+}
+
+.tarif-sayisi {
+  font-weight: bold;
+  margin-bottom: 14px;
+  color: #4e0404;
+}
+
+body.karanlik .filtre-alani {
+  background-color: #27211d;
+  border-color: #4a3c34;
+}
+
+body.karanlik .filtre-alani input[type="text"],
+body.karanlik .filtre-alani select {
+  background-color: #1a1715;
+  color: #f7f4eb;
+  border-color: #d48b8b;
+}
+
+body.karanlik .favori-etiket,
+body.karanlik .tarif-sayisi {
+  color: #f7f4eb;
+}
+
+body.karanlik #filtreTemizle {
+  background-color: #4e0404;
+  color: #f7f4eb;
+  border-color: #d48b8b;
+}
+
+body.karanlik #filtreTemizle:hover {
+  background-color: #d48b8b;
+  color: #1a1715;
 }

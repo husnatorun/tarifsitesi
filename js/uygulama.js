@@ -21,7 +21,6 @@ if (temaDugmesi) {
   });
 }
 
-//  TARİF EKLEME VE LOCALSTORAGE'A KAYDETME
 const tarifFormu = document.querySelector("#tarifFormu");
 
 if (tarifFormu) {
@@ -62,13 +61,37 @@ if (tarifFormu) {
   });
 }
 
-//  TARİFLERİ LİSTELEME, SİLME VE DÜZENLEME
 const tarifListesi = document.querySelector("#tarifListesi");
+const aramaKutusu = document.querySelector("#aramaKutusu");
+const kategoriFiltre = document.querySelector("#kategoriFiltre");
+const zorlukFiltre = document.querySelector("#zorlukFiltre");
+const favoriFiltre = document.querySelector("#favoriFiltre");
+const filtreTemizle = document.querySelector("#filtreTemizle");
+const tarifSayisi = document.querySelector("#tarifSayisi");
 
 function tarifleriGoster() {
   if (!tarifListesi) return;
 
   const tarifler = JSON.parse(localStorage.getItem("tarifler")) || [];
+
+  const arananKelime = aramaKutusu ? aramaKutusu.value.toLowerCase().trim() : "";
+  const secilenKategori = kategoriFiltre ? kategoriFiltre.value : "hepsi";
+  const secilenZorluk = zorlukFiltre ? zorlukFiltre.value : "hepsi";
+  const sadeceFavori = favoriFiltre ? favoriFiltre.checked : false;
+
+  const filtrelenenTarifler = tarifler.filter(function (tarif) {
+    const isimUyuyor = tarif.ad.toLowerCase().includes(arananKelime);
+    const kategoriUyuyor = secilenKategori === "hepsi" || tarif.kategori === secilenKategori;
+    const zorlukUyuyor = secilenZorluk === "hepsi" || tarif.zorluk === secilenZorluk;
+    const favoriUyuyor = !sadeceFavori || tarif.favori === true;
+
+    return isimUyuyor && kategoriUyuyor && zorlukUyuyor && favoriUyuyor;
+  });
+
+  if (tarifSayisi) {
+    tarifSayisi.textContent = "Gösterilen tarif sayısı: " + filtrelenenTarifler.length;
+  }
+
   tarifListesi.innerHTML = "";
 
   if (tarifler.length === 0) {
@@ -76,7 +99,12 @@ function tarifleriGoster() {
     return;
   }
 
-  tarifler.forEach(function (tarif) {
+  if (filtrelenenTarifler.length === 0) {
+    tarifListesi.innerHTML = "<p>Aradığınız kriterlere uygun tarif bulunamadı.</p>";
+    return;
+  }
+
+  filtrelenenTarifler.forEach(function (tarif) {
     const kart = document.createElement("div");
     kart.classList.add("kart");
 
@@ -132,6 +160,32 @@ function tarifleriGoster() {
         tarifleriGoster();
       }
     });
+  });
+}
+
+if (aramaKutusu) {
+  aramaKutusu.addEventListener("input", tarifleriGoster);
+}
+
+if (kategoriFiltre) {
+  kategoriFiltre.addEventListener("change", tarifleriGoster);
+}
+
+if (zorlukFiltre) {
+  zorlukFiltre.addEventListener("change", tarifleriGoster);
+}
+
+if (favoriFiltre) {
+  favoriFiltre.addEventListener("change", tarifleriGoster);
+}
+
+if (filtreTemizle) {
+  filtreTemizle.addEventListener("click", function () {
+    aramaKutusu.value = "";
+    kategoriFiltre.value = "hepsi";
+    zorlukFiltre.value = "hepsi";
+    favoriFiltre.checked = false;
+    tarifleriGoster();
   });
 }
 
