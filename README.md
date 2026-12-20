@@ -43,3 +43,11 @@ Bu hafta projeye tarayıcı tabanlı kalıcı veri saklama özelliği kazandır�
 - **Dinamik Listeleme (Read):** `JSON.parse` ile okunan tarifler, `document.createElement` ve `forEach` döngüsü kullanılarak sayfada dinamik kartlar (`.kart`) halinde oluşturuldu.
 - **Güncelleme ve Silme (Update / Delete):** Her tarif kartına `data-id` özelliğiyle bağlı **Düzenle** (`find` ve `prompt`) ve **Sil** (`filter`) butonları eklendi; yapılan değişikliklerin anlık olarak `localStorage`'a ve ekrana yansıması sağlandı.
 - **Responsive Izgara Tasarımı:** CSS Grid (`grid-template-columns: repeat(2, 1fr)`) kullanılarak tarif kartlarının masaüstünde ikişer sütun, mobil cihazlarda tek sütun halinde hizalanması ve karanlık mod buton stilleri tamamlandı.
+
+### Hafta 8: Anlık Arama, Çoklu Filtreleme ve Arayüz İyileştirmeleri
+Bu hafta `tarifler.html` sayfasına etkileşimli arama ve filtreleme özellikleri eklenmiş, arayüz iyileştirmeleri tamamlanmıştır:
+- **Anlık İsim Araması:** `#aramaKutusu` alanına bağlanan `input` olayı ile kullanıcı yazı yazdıkça büyük/küçük harf duyarsız (`toLowerCase`, `trim`, `includes`) anlık arama özelliği eklendi.
+- **Çoklu Filtreleme:** Kategori (`#kategoriFiltre`), zorluk derecesi (`#zorlukFiltre`) ve sadece favoriler (`#favoriFiltre`) kontrolleri `change` olaylarıyla bağlanarak `filter()` metodu üzerinden tüm kriterlerin aynı anda birlikte çalışması sağlandı.
+- **Dinamik Sayaç ve Boş Durum Mesajı:** Filtreleme sonucunda ekranda listelenen tarif sayısını anlık gösteren sayaç (`#tarifSayisi`) ve kriterlere uygun sonuç bulunamadığında kullanıcıyı bilgilendiren uyarı mesajı eklendi.
+- **Filtreleri Temizle Butonu:** Tek tıkla tüm arama ve filtre seçimlerini varsayılan haline döndüren `#filtreTemizle` butonu oluşturuldu.
+- **Arayüz ve Karanlık Mod Uyumu:** Filtre çubuğu Flexbox (`flex-wrap: wrap`) ile mobil uyumlu hale getirildi; sitenin bordo-krem renk paletine ve `body.karanlik` temasına uygun stiller tamamlandı.
