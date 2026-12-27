@@ -57,4 +57,4 @@ Projenin son haftasında eksik sayfa tamamlanmış, test süreçleri yürütülm
 - **Hakkımda Sayfası (`hakkimda.html`):** Proje planında yer alan geliştirici bilgileri, projenin amacı ve kullanılan teknolojiler mevcut kart tasarımı ve karanlık tema ile uyumlu şekilde eklendi; tüm sayfaların navigasyon menüsüne bağlantısı verildi.
 - **Standart ve Hata Kontrolleri:** W3C resmi HTML/CSS doğrulayıcı servisleri güvenlik nedeniyle geçici olarak kapalı olduğu için tüm HTML, CSS ve JavaScript dosyaları VS Code *Problems* paneli ve tarayıcı *Console* ekranı üzerinden kontrol edilerek sıfır hata ile doğrulandı.
 - **Çapraz Tarayıcı ve Mobil Uyumluluk Testleri:** Proje farklı tarayıcılarda ve geliştirici araçları (Device Toolbar) üzerinden mobil ekran boyutlarında test edilerek menü, filtre alanı ve kart ızgara yapısının sorunsuz çalıştığı onaylandı.
-- **Son Teslim ve Dokümantasyon:** GitHub deposu düzenlendi, `README.md` dokümantasyonu tamamlandı ve nihai proje sunum videosu hazırlandı.
+- **Son Teslim ve Dokümantasyon:** GitHub deposu düzenlendi, `README.md` dokümantasyonu tamamlandı ve haftalık video hazırlandı.
